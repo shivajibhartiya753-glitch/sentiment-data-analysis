@@ -78,15 +78,31 @@ Technique used: **TF-IDF Vectorization**
 
 ---
 
-## 🖼️ Plots Included (`/plots/`)
+## 🖼️ Visual Results (Embedded Plots)
 
-| Plot Description | File Name |
-|------------------|----------------------------------------|
-| Sentiment Class Distribution | `sentiment_class_distribution.png` |
-| Review Wordcount Distribution | `review_wordcount_distribution.png` |
-| Logistic Regression Confusion Matrix | `confusion_matrix_logistic_regression.png` |
-| Random Forest Confusion Matrix | `confusion_matrix_random_forest.png` |
-| Model Accuracy Comparison | `model_accuracy_comparison.png` |
+### 📌 Sentiment Class Distribution
+![Sentiment Class Distribution](plots/sentiment_class_distribution.png)
+
+---
+
+### 📌 Review Word Count Distribution
+![Review Wordcount Distribution](plots/review_wordcount_distribution.png)
+
+---
+
+### 📌 Confusion Matrix — Logistic Regression
+![Confusion Matrix LR](plots/confusion_matrix_logistic_regression.png)
+
+---
+
+### 📌 Confusion Matrix — Random Forest
+![Confusion Matrix RF](plots/confusion_matrix_random_forest.png)
+
+---
+
+### 📌 Model Accuracy Comparison
+![Accuracy Comparison](plots/model_accuracy_comparison.png)
+
 
 ---
 
