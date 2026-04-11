@@ -6,9 +6,7 @@
 
 ## 👨‍💻 Authors
 - **Shivam Kumar Gautam**
-- **Divyansh Tiwari**
-- **Abhishek Thakur**
-- **Md Kaif**
+  
 
 **Course:** B.Tech CSE (Data Science & Artificial Intelligence)
 
